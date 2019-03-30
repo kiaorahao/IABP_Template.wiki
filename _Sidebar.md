@@ -1,8 +1,8 @@
 ### 最终报告-***你的标题***
 - 1\. **学科的全局认识
-    - [1.1 时间](https://github.com/kiaorahao/IA003BP/wiki/1.1-time.md)
-    - [1.2 空间](https://github.com/kiaorahao/IA003BP/wiki/1.2-space.md)
-    - [1.3 变量关系](https://github.com/kiaorahao/IA003BP/wiki/1.3-Variable.md)
+    - [1.1 时间](https://github.com/kiaorahao/IABP_Template/wiki/1.1-time)
+    - [1.2 空间](https://github.com/kiaorahao/IABP_Template/wiki/1.2-space.md)
+    - [1.3 变量关系](https://github.com/kiaorahao/IABP_Template/wiki/1.3-Variable.md)
 - 2\. **行业的全局认识
     - [2.1 时间](https://github.com/kiaorahao/IA003BP/wiki/2.1-time.md)
     - [2.2 空间](https://github.com/kiaorahao/IA003BP/wiki/2.2-space.md)
